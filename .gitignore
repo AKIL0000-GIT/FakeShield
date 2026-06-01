@@ -1,0 +1,34 @@
+# ── Environment & Secrets ──────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Large Dataset (too big for GitHub) ─────────────────────────────────────────
+*.csv
+WELFake_Dataset.csv
+
+# ── Node / Frontend ────────────────────────────────────────────────────────────
+fakeshield/node_modules/
+fakeshield/dist/
+fakeshield/.vite/
+
+# ── OS & Editor ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
